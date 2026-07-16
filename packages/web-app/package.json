@@ -1,0 +1,21 @@
+{
+  "name": "@vidautomate/web-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/server.ts",
+    "build": "tsc",
+    "start": "bun run src/server.ts",
+    "publish": "bash ../../publish.sh"
+  },
+  "dependencies": {
+    "@vidautomate/core": "workspace:*",
+    "hono": "^4.7.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}

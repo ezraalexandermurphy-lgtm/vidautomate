@@ -1,0 +1,11 @@
+file '/home/team/shared/video-pipeline/assets/0d7f59a4-cf11-4a2e-bf87-bcc051defb83-scene-0.png'
+duration 4
+file '/home/team/shared/video-pipeline/assets/0d7f59a4-cf11-4a2e-bf87-bcc051defb83-scene-1.png'
+duration 5
+file '/home/team/shared/video-pipeline/assets/0d7f59a4-cf11-4a2e-bf87-bcc051defb83-scene-2.png'
+duration 5
+file '/home/team/shared/video-pipeline/assets/0d7f59a4-cf11-4a2e-bf87-bcc051defb83-scene-3.png'
+duration 6
+file '/home/team/shared/video-pipeline/assets/0d7f59a4-cf11-4a2e-bf87-bcc051defb83-scene-4.png'
+duration 5
+file '/home/team/shared/video-pipeline/assets/0d7f59a4-cf11-4a2e-bf87-bcc051defb83-scene-4.png'

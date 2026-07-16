@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:02,882
+AI is diagnosing diseases faster than any
+
+2
+00:00:02,882 --> 00:00:05,764
+human doctor. In 2023, an AI system
+
+3
+00:00:05,764 --> 00:00:07,823
+detected breast cancer years before
+
+4
+00:00:07,823 --> 00:00:09,881
+traditional methods could. The algorithm
+
+5
+00:00:09,881 --> 00:00:12,352
+analyzed millions of scans in minutes,
+
+6
+00:00:12,352 --> 00:00:14,823
+finding patterns invisible to the human
+
+7
+00:00:14,823 --> 00:00:18,528
+eye. And it's not just cancer — AI is
+
+8
+00:00:18,528 --> 00:00:20,588
+predicting heart attacks, spotting rare
+
+9
+00:00:20,588 --> 00:00:22,234
+diseases, and personalizing treatments.
+
+10
+00:00:22,234 --> 00:00:25,528
+The future of medicine isn't just human —
+
+11
+00:00:25,528 --> 00:00:28,000
+it's human and AI working together.

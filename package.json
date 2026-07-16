@@ -1,0 +1,22 @@
+{
+  "name": "vidautomate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run --filter=@vidautomate/* build",
+    "dev": "bun run --filter=@vidautomate/web-app dev",
+    "lint": "bun run --filter=@vidautomate/* lint",
+    "test": "bun run --filter=@vidautomate/* test",
+    "db:migrate": "bun run --filter=@vidautomate/core db:migrate",
+    "db:seed": "bun run --filter=@vidautomate/core db:seed",
+    "publish": "bun run --filter=@vidautomate/web-app publish"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}

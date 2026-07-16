@@ -1,0 +1,57 @@
+{
+  "id": "0d7f59a4-cf11-4a2e-bf87-bcc051defb83",
+  "niche": "tech-facts",
+  "topic": "How AI is changing healthcare",
+  "hook": "AI is diagnosing diseases faster than any human doctor",
+  "scenes": [
+    {
+      "index": 0,
+      "text": "AI is diagnosing diseases faster than any human doctor.",
+      "duration": 4,
+      "visualDescription": "Futuristic AI brain scanning medical data with glowing neural networks",
+      "visualStyle": "futuristic, digital health",
+      "transition": "fade",
+      "overlayText": "AI IN HEALTHCARE"
+    },
+    {
+      "index": 1,
+      "text": "In 2023, an AI system detected breast cancer years before traditional methods could.",
+      "duration": 5,
+      "visualDescription": "Split screen showing mammogram scan on one side and AI analysis on the other with highlighted areas",
+      "visualStyle": "medical tech, clean",
+      "transition": "fade",
+      "overlayText": "YEARS EARLIER DETECTION"
+    },
+    {
+      "index": 2,
+      "text": "The algorithm analyzed millions of scans in minutes, finding patterns invisible to the human eye.",
+      "duration": 5,
+      "visualDescription": "Abstract visualization of data patterns and neural network connections glowing",
+      "visualStyle": "abstract, tech",
+      "transition": "slide"
+    },
+    {
+      "index": 3,
+      "text": "And it's not just cancer — AI is predicting heart attacks, spotting rare diseases, and personalizing treatments.",
+      "duration": 6,
+      "visualDescription": "Digital heart with data streams flowing around it, medical icons floating",
+      "visualStyle": "medical, digital art",
+      "transition": "slide",
+      "overlayText": "HEART ATTACK PREDICTION"
+    },
+    {
+      "index": 4,
+      "text": "The future of medicine isn't just human — it's human and AI working together.",
+      "duration": 5,
+      "visualDescription": "Human hand and robotic hand reaching toward each other with glowing connection",
+      "visualStyle": "inspiring, futuristic",
+      "transition": "fade"
+    }
+  ],
+  "cta": "Follow for more mind-blowing tech facts",
+  "hashtags": [
+    "#AI #Healthcare #Tech #FutureOfMedicine #ArtificialIntelligence"
+  ],
+  "estimatedDuration": 30,
+  "affiliateEmbedded": false
+}
